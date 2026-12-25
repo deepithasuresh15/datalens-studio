@@ -1,0 +1,26 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+server-*.log
+
+dashboard-preview.png
+
+upload-preview.png
+
+mobile-preview.png
+
+# Never commit local or uploaded data or secrets
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+*.log
+uploads/
+private/
+datasets/
+*.csv
+*.xls
+*.xlsx
+!tests/fixtures/sample-workbook.xlsx

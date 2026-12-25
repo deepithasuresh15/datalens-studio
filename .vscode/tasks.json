@@ -1,0 +1,52 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Open DataLens in Chrome",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "start_chrome.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Start DataLens",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "app.py"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run DataLens tests",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "Evaluate DataLens offline",
+      "type": "process",
+      "command": "python",
+      "args": [
+        "evaluate.py"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}
